@@ -1,0 +1,27 @@
+// Fungsi untuk menampilkan modal profil
+        function showProfileModal() {
+            const modal = document.getElementById('profileModal');
+            modal.classList.add('active');
+        }
+
+        // Fungsi untuk menutup modal profil
+        function closeProfileModal() {
+            const modal = document.getElementById('profileModal');
+            modal.classList.remove('active');
+        }
+
+        // Event listener untuk klik pada foto profil
+        document.getElementById('profilePic').addEventListener('click', showProfileModal);
+
+        // Event listener untuk klik pada nama kontak
+        document.getElementById('contactName').addEventListener('click', showProfileModal);
+
+        // Event listener untuk tombol close modal
+        document.getElementById('closeModal').addEventListener('click', closeProfileModal);
+
+        // Event listener untuk klik di luar modal content
+        document.getElementById('profileModal').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closeProfileModal();
+            }
+        });
